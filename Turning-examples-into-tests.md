@@ -12,3 +12,5 @@ From 2016-10-09.
 
 - [ ] I am a checkbox
 - [ ] I am another checkbox
+- [x] I am a checked checkbox
+- [] I am not a checkbox
